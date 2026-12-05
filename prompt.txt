@@ -1,0 +1,1 @@
+Build R1 for make.fun competition u-stephenc98-the-hundred-play-pitch-jam-03cea4bd ("The Hundred-Play Pitch Jam"): a four-line original game pitch — Name, Hook, Core loop, Why replay — written by main.py to /output/entry.txt, plain text, at most 120 words and 800 characters.
